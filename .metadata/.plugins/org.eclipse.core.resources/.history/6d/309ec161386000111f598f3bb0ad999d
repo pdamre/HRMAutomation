@@ -1,0 +1,11 @@
+package testClassesExecution;
+
+import base.BaseClass;
+
+public class LogInTest extends BaseClass {
+
+	public void login() {
+		
+		
+	}
+}

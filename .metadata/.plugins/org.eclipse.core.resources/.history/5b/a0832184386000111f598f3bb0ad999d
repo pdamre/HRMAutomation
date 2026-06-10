@@ -1,0 +1,14 @@
+package testClassesExecution;
+
+import base.BaseClass;
+import base.LoginPage;
+
+public class LogInTest extends BaseClass {
+
+	public void verifyLogin() {
+
+		LoginPage login = new LoginPage(driver);
+		login.hRMLogIn(rec.getUsername(), rec.getPassword());
+
+	}
+}
