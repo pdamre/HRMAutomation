@@ -9,10 +9,11 @@ import base.LoginPage;
 public class LogInTest extends BaseClass {
 
 	@Test
-	public void verifyLogin ()throws InterruptedException {
+	public void verifyLogin ()  {
 
 		LoginPage login = new LoginPage(driver);
 		login.hRMLogIn(rec.getUsername(), rec.getPassword());
         Assert.assertTrue(login.confirmUser(),"LoginFailed");
 	}
+	
 }
